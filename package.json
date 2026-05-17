@@ -1,0 +1,37 @@
+{
+  "name": "v0-project",
+  "version": "1.0.0",
+  "description": "AI-powered study notes app built from your lecture slides.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nihit1213/Bio-App.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nihit1213/Bio-App/issues"
+  },
+  "homepage": "https://github.com/Nihit1213/Bio-App#readme",
+  "dependencies": {
+    "autoprefixer": "^10.5.0",
+    "lucide-react": "^1.16.0",
+    "next": "^16.2.6",
+    "postcss": "^8.5.14",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "tailwindcss": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "25.8.0",
+    "@types/react": "19.2.14",
+    "typescript": "6.0.3"
+  }
+}
