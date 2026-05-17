@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biology & Bioinformatics Study Notes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📚 Study Notes Generator</h1>
+      <p>AI-powered study notes from your lecture slides</p>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <h2>Generate Study Notes</h2>
+        <form id="noteForm">
+          <div class="form-group">
+            <label for="unitName">Unit/Chapter Name:</label>
+            <input type="text" id="unitName" name="unitName" placeholder="e.g., Cellular Biology" required />
+          </div>
+
+          <div class="form-group">
+            <label for="title">Lesson Title:</label>
+            <input type="text" id="title" name="title" placeholder="e.g., Cell Structure and Function" required />
+          </div>
+
+          <div class="form-group">
+            <label for="ref">Lecture Slide Content:</label>
+            <textarea
+              id="ref"
+              name="ref"
+              placeholder="Paste your lecture slide content here..."
+              rows="8"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">Generate Notes</button>
+        </form>
+      </section>
+
+      <section class="output-section" id="outputSection" style="display: none">
+        <h2>Your Study Notes</h2>
+        <div id="output" class="notes-content"></div>
+        <button class="btn-secondary" onclick="resetForm()">Generate More Notes</button>
+      </section>
+
+      <div id="loading" class="loading" style="display: none">
+        <div class="spinner"></div>
+        <p>Generating your study notes...</p>
+      </div>
+
+      <div id="error" class="error" style="display: none"></div>
+    </main>
+
+    <footer>
+      <p>✨ Powered by Claude AI & Vercel Serverless Functions</p>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
